@@ -3,11 +3,9 @@ substitutions:
   _REGION: "europe-west1"
   _REPO: "cloud-run-ktor-hello-repo"
 steps:
-  - name: 'gradle:9.0.0-jdk21'
+  - name: 'gradle:9.7.1-jdk21'
     id: 'build-image'
     dir: '.'
-    env:
-      - 'PROJECT_ID=$PROJECT_ID'
     entrypoint: bash
     args:
       - -c
@@ -25,3 +23,4 @@ steps:
       - --platform=managed
       - --allow-unauthenticated
       - --execution-environment=gen2
+      - --set-env-vars=GOOGLE_CLOUD_PROJECT=${PROJECT_ID}

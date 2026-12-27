@@ -24,8 +24,7 @@ jib {
         mainClass = "com.zamolski.crkhello.app.MainKt"
         ports = listOf("8080")
         environment = mapOf(
-            "BUILD_MODE" to "JIB",
-            "PROJECT_ID" to providers.environmentVariable("PROJECT_ID").orElse("local").get()
+            "BUILD_MODE" to "JIB"
         )
     }
 }
