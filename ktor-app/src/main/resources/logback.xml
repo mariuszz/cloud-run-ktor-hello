@@ -1,15 +1,19 @@
 <configuration>
-    <include resource="net/logstash/logback/logback-include.xml"/>
-
     <appender name="JSON_CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
         <encoder class="net.logstash.logback.encoder.LoggingEventCompositeJsonEncoder">
             <providers>
-                <timestamp/>
-                <logLevel/>
+                <timestamp>
+                    <fieldName>time</fieldName>
+                    <timeZone>UTC</timeZone>
+                </timestamp>
+                <logLevel>
+                    <fieldName>severity</fieldName>
+                </logLevel>
                 <threadName/>
                 <loggerName/>
                 <message/>
-                <mdc />
+                <arguments/>
+                <mdc/>
                 <stackTrace/>
             </providers>
         </encoder>

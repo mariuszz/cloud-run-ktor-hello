@@ -1,23 +1,25 @@
 [versions]
-kotlin = "2.2.10"
-ktor = "3.2.3"
-jib = "3.4.5"
-slf4j = "2.0.17"
-logback = "1.5.18"
-logstashLogbackEncoder = "8.1"
-opentelemetry = "1.56.0"
-opentelemetry-google-cloud = "0.36.0"
-opentelemetry-semconv = "1.37.0"
+kotlin = "2.4.10"
+ktor = "3.5.2"
+jib = "3.5.4"
+slf4j = "2.0.18"
+logback = "1.6.3"
+logstashLogbackEncoder = "9.0"
+opentelemetry = "1.65.0"
+opentelemetry-semconv = "1.43.0"
+googleAuth = "1.50.0"
+junit = "6.1.3"
 
 [libraries]
 ktor-bom = { module = "io.ktor:ktor-bom", version.ref = "ktor" }
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
-logback = {module = "ch.qos.logback:logback-classic", version.ref = "logback"}
-logback-logstash-encoder = {module = "net.logstash.logback:logstash-logback-encoder", version.ref = "logstashLogbackEncoder"}
+logback = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+logback-logstash-encoder = { module = "net.logstash.logback:logstash-logback-encoder", version.ref = "logstashLogbackEncoder" }
 opentelemetry-bom = { module = "io.opentelemetry:opentelemetry-bom", version.ref = "opentelemetry" }
-opentelemetry-google-cloud = { module = "com.google.cloud.opentelemetry:exporter-metrics", version.ref = "opentelemetry-google-cloud" }
 opentelemetry-semconv = { module = "io.opentelemetry.semconv:opentelemetry-semconv", version.ref = "opentelemetry-semconv" }
+google-auth-oauth2 = { module = "com.google.auth:google-auth-library-oauth2-http", version.ref = "googleAuth" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
 
 [plugins]
-kotlin-jvm           = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
-jib                  = { id = "com.google.cloud.tools.jib", version.ref = "jib" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+jib = { id = "com.google.cloud.tools.jib", version.ref = "jib" }
